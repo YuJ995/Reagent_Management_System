@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+.npm/
+npm-debug.log*
+yarn-error.log
+
+# 日志
+logs/
+*.log
+
+# IDE / 系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 敏感配置
+.env
+.env.*
+config.py
+*.key
+*.pem
+cookies.txt
+
+# 数据库真实数据/备份
+reagent_db.sql
+*.db
+*.sqlite3
+*.bak
+
+# 上传与运行时
+uploads/
+backend/uploads/
+lo_profile/
+instance/
+
+# 业务文档
+供应商考核评价表-2020.09.15.doc
